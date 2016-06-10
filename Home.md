@@ -19,7 +19,7 @@ This repository contains the code for VertNet's web data portal ([http://portal.
 
 See this wiki page for information on how to contribute to the development of the data portal:
 
-> [https://github.com/VertNet/portal-web/wiki/portal-development][portal-development]
+> [https://github.com/VertNet/portal-web/wiki/Portal-development][portal-development]
 
 # License
 
@@ -48,4 +48,4 @@ along with this program. If not, [see here](http://www.gnu.org/licenses/).
 [vn-geoapi]: https://github.com/VertNet/api-geospatial
 [vn-usagestats]: https://github.com/VertNet/usagestats
 [vn-bigquery]: https://github.com/VertNet/bigquery
-[portal-development]: https://github.com/VertNet/portal-web/wiki/portal-development
+[portal-development]: https://github.com/VertNet/portal-web/wiki/Portal-development
