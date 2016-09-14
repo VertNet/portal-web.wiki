@@ -208,7 +208,7 @@ After entering your credentials, a new branch will be created with your changes.
 <a name="test-your-changes-in-a-new-version"></a>
 ## Test your changes in a new version
 
-Even though your new version of the portal worked fine on your machine, it might not work exactly as expected in a real live environment. Therefore, it is wise to first deploy your work to a different version of the live portal, just for testing purposes. App Engine infrastructure allows vertain amount of different versions for each deployed service. To see the currently deployed ones, run the following command (make sure you have the Google Cloud SDK properly installed first):
+Even though your new version of the portal worked fine on your machine, it might not work exactly as expected in a real live environment. Therefore, it is wise to first deploy your work to a different version of the live portal, just for testing purposes. App Engine infrastructure allows a limited number of distinct versions for each deployed service. To see the currently deployed ones, run the following command (make sure you have the Google Cloud SDK properly installed first):
 
 ```bash
 $ gcloud preview app versions list --service portal-web
