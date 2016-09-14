@@ -211,7 +211,7 @@ After entering your credentials, a new branch will be created with your changes.
 Even though your new version of the portal worked fine on your machine, it might not work exactly as expected in a real live environment. Therefore, it is wise to first deploy your work to a different version of the live portal, just for testing purposes. App Engine infrastructure allows a limited number of distinct versions for each deployed service. To see the currently deployed ones, run the following command (make sure you have the Google Cloud SDK properly installed first):
 
 ```bash
-$ gcloud preview app versions list --service portal-web
+$ gcloud app versions list --service portal-web
 ```
 
 This will return something like this
@@ -235,7 +235,7 @@ Then, go back to the root folder of the service and run the deployment command:
 
 ```bash
 $ cd ..
-$ gcloud preview app deploy --version <version_name> portal-web.yaml
+$ gcloud app deploy --version <version_name> portal-web.yaml
 ```
 
 Make sure you replace `<version_name>` for the name you chose for your version. It will ask for confirmation and show the URL your version will be deployed to (will most likely be `http://<your-version>.portal-web.vertnet-portal.appspot.com`). If all is good, confirm and after a few moments, you will be able to access the new version through that URL.
@@ -301,8 +301,8 @@ Just as important as the rest of the process (for code maintenance purposes) is 
 This can be done with the `gcloud` command in two steps, like so:
 
 ```bash
-$ gcloud preview app versions --service portal-web --stop <version_name>
-$ gcloud preview app versions --service portal-web --delete <version_name>
+$ gcloud app versions --service portal-web --stop <version_name>
+$ gcloud app versions --service portal-web --delete <version_name>
 ```
 
 The first step stops the version, so that it is safe deleting it. The second one permanently deletes the version. You can run again the `list` command to check that the version does not exist anymore (See [above](#test-your-changes-in-a-new-version))
