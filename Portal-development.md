@@ -13,7 +13,7 @@ This wiki page shows an overview of the current architecture of the `portal-web`
     1. [Grabbing the code](#grabbing-the-code)
     1. [Launching the development server](#launching-the-development-server)
 1. [Development best practices](#development-best-practices)
-    1. [Before getting you hands dirty...](#before-getting-you-hands-dirty)
+    1. [Before getting your hands dirty...](#before-getting-your-hands-dirty)
     1. [Create and activate a new branch](#create-and-activate-a-new-branch)
     1. [Commit your work](#commit-your-work)
 1. [Deployment](#deployment)
@@ -146,7 +146,7 @@ $ dev_appserver.py --storage_path=data portal-web.yaml
 # Development best practices
 
 <a name="before-getting-you-hands-dirty"></a>
-## Before getting you hands dirty...
+## Before getting your hands dirty...
 
 ... there are a few things to keep in mind when contributing to the development of the portal. Code maintenance is a difficult and never-ending task, so we encourage a set of best practices in order to make the development process smoother and everyone's life easier.
 
