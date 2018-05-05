@@ -267,6 +267,14 @@ Make sure you have a valid (filled) copy of `auth.txt` stored in your applicatio
 
 If that is not the case, there might be another authentication file missing, but this one is only useful for certain publisher statistics generation: `cdbkey.txt`. There is also a template for this file here: [https://github.com/VertNet/portal-web/blob/master/vertnet/service/cdbkey.txt.sample](https://github.com/VertNet/portal-web/blob/master/vertnet/service/cdbkey.txt.sample).
 
+<a name="deploy_production_version"></a>
+## Deploy the production version
+Once the app is satisfactorily tested, deploy it to the production version:
+
+```bash
+$ gcloud app deploy --version prod portal-web.yaml --promote
+```
+
 <a name="merging-your-changes-in-the-master-branch"></a>
 ## Merging your changes in the `master` branch
 
